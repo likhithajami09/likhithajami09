@@ -56,7 +56,9 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| 🎬 **Amazon Prime Video — Content Analytics Dashboard** | Turned a 9,668-title Prime Video dataset into an interactive dashboard: 7,814 movies vs. 1,854 shows, genre & rating trends, and a content boom in 2021 — full pipeline from raw data → SQL cleaning → Power BI, styled in the Prime aesthetic | `MySQL` `Power BI` |
+| 🎬 **[Amazon Prime Video — Content Analytics Dashboard]
+(https://github.com/likhithajami09/Amazon-Prime-Video-Analytics)** |
+| 🐟 **[Amazon Prime Video — Content Analytics Dashboard](https://github.com/likhithajami09/Amazon-Prime-Video-Analytics)** | Turned a 9,668-title Prime Video dataset into an interactive dashboard: 7,814 movies vs. 1,854 shows, genre & rating trends, and a content boom in 2021 — full pipeline from raw data → SQL cleaning → Power BI, styled in the Prime aesthetic | `MySQL` `Power BI` |
 | 🐟 **[Smart Aquaculture — Dissolved Oxygen Prediction](https://github.com/likhithajami09/Dissolved_Oxygen_Prediction)** | A hybrid deep learning ensemble (LightGBM + BiLSTM + GRU + RNN + Attention) that predicts dissolved oxygen in real time — hit **97.85% accuracy**, beating standalone LSTM/GRU baselines — wrapped in a Flask web app with secure login | `Python` `Deep Learning` `Flask` |
 | 🎤 **[Group Discussion with AI](https://github.com/likhithajami09/Group_Discussion_with_AI)** | A live mock group-discussion room powered by AI — pick a topic & difficulty, speak or type with virtual participants, and get scored on the spot. Built for interview prep and communication practice, with voice recognition + AI-generated responses | `Python` `Flask` `NLP` `Speech API` |
 | 📨 **[Email Automation Bot](https://github.com/likhithajami09/Email_Automation_Bot)** | Send hundreds of *personalized* emails in one click — bulk sending from a CSV, scheduling, and PIN-based attachment mapping so every recipient auto-gets their own file. An interactive Streamlit app that cut manual effort by 42% | `Python` `Streamlit` `SMTP` `Pandas` |
