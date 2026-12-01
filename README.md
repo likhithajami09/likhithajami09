@@ -61,7 +61,7 @@
 | 🎤 **[Group Discussion with AI](https://github.com/likhithajami09/Group_Discussion_with_AI)** | A live mock group-discussion room powered by AI — pick a topic & difficulty, speak or type with virtual participants, and get scored on the spot. Built for interview prep and communication practice, with voice recognition + AI-generated responses | `Python` `Flask` `NLP` `Speech API` |
 | 📨 **[Email Automation Bot](https://github.com/likhithajami09/Email_Automation_Bot)** | Send hundreds of *personalized* emails in one click — bulk sending from a CSV, scheduling, and PIN-based attachment mapping so every recipient auto-gets their own file. An interactive Streamlit app that cut manual effort by 42% | `Python` `Streamlit` `SMTP` `Pandas` |
 | 🌐 **[Personal Portfolio Website](https://github.com/likhithajami09/Personal_Portfolio_Website_Django)** | A Django-powered personal portfolio site showcasing projects, skills, and experience | `Python` `Django` |
-| 🛒 **E-Commerce Sales Analysis Dashboard** | Cleaned & validated 50,000+ e-commerce records, then built SQL queries and an interactive Power BI dashboard for KPI monitoring — boosted reporting visibility by ~38% during stakeholder reviews | `SQL` `Power BI` `Excel` |
+| 🛒 **[E-Commerce Sales Analysis Dashboard](https://github.com/likhithajami09/ECommerce-Sales-Customer-Insights)** | Cleaned & validated 50,000+ e-commerce records, then built SQL queries and an interactive Power BI dashboard for KPI monitoring — boosted reporting visibility by ~38% during stakeholder reviews | `SQL` `Power BI` `Excel` |
 
 ---
 
