@@ -82,19 +82,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=likhithajami09&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Likhitha's GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithajami09&layout=compact&hide_border=true&theme=default" alt="Top Languages" height="165"/>
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=likhithajami09&theme=default&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
 ### 🤝 Open to Collaborate On
 
 - Open-source projects (data analytics, ML/AI)
